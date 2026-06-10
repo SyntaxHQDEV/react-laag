@@ -5,6 +5,9 @@
   "author": "Erik Verweij",
   "homepage": "https://www.react-laag.com/",
   "repository": "everweij/react-laag",
+  "bugs": {
+    "url": "https://github.com/everweij/react-laag/issues"
+  },
   "module": "dist/react-laag.esm.js",
   "main": "dist/index.js",
   "typings": "dist/index.d.ts",
